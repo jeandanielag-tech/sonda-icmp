@@ -1,7 +1,8 @@
 #!/bin/bash
+# Sonda ICMP para monitoreo de conectividad y registro en log
 export PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
 TARGET_IP="8.8.8.8"
-LOG_FILE="/home/xan/sonda-icmp"
+LOG_FILE="/home/xan/sonda-icmp/sonda.log"
 TIMESTAMP="$(/usr/bin/date +"%Y-%m-%d %H:%M:%S")"
 
 PING="/usr/bin/ping"
